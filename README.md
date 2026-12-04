@@ -1,4 +1,8 @@
-<img alt="Szymon Kaczmarczyk - I build interfaces that move." src="hero.svg" width="100%">
+<img src="hero.svg" width="100%" alt="Szymon Kaczmarczyk - I build interfaces that move.">
+
+<img src="projects.svg" width="100%" alt="Projects: cyberstart, panrouter, projekt 195, ceralab, enklawa villas, restaurant esencja, f1 race predictor, lull">
+
+<img src="activity.svg" width="100%" alt="Thanks for stopping by">
 
 I live somewhere between web development and marketing. I like building things people actually click, and
 figuring out why they click.
