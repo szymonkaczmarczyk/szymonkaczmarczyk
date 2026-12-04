@@ -1,4 +1,4 @@
-<img src="hero.svg" width="100%" alt="Szymon Kaczmarczyk - I build interfaces that move.">
+<img src="hero-terminal.svg" width="100%" alt="Szymon Kaczmarczyk - I build interfaces that move.">
 
 <img src="projects.svg" width="100%" alt="Projects: cyberstart, panrouter, projekt 195, ceralab, enklawa villas, restaurant esencja, f1 race predictor, lull">
 
